@@ -1,0 +1,15 @@
+# Tokens are read from GITHUB_TOKEN (or GH_TOKEN) and OKTA_API_TOKEN.
+# AWS uses the normal boto3 credential chain or the profile named below.
+github:
+  repos:
+    - repo: ossydotpy/noti
+      branch: main
+    - repo: ossydotpy/controlprobe
+
+aws:
+  profile: default
+  region: us-east-1
+  label: aws-production
+
+okta:
+  org_url: https://example.okta.com

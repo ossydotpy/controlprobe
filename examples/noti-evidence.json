@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-18T14:10:29Z",
+  "records": [
+    {
+      "collected_at": "2026-12-18T14:10:29Z",
+      "control_id": "GH-BRANCH-001",
+      "duration_ms": 1,
+      "error": null,
+      "expected": "Branch protection is enabled on the default branch.",
+      "observed": {
+        "branch": "main",
+        "protected": false,
+        "repo": "ossydotpy/noti"
+      },
+      "remediation": "Enable branch protection for the default branch in repository settings.",
+      "source": "github:ossydotpy/noti",
+      "status": "fail",
+      "title": "Default branch is protected"
+    },
+    {
+      "collected_at": "2026-12-18T14:10:29Z",
+      "control_id": "GH-BRANCH-002",
+      "duration_ms": 1,
+      "error": null,
+      "expected": "Pull requests require at least one approving review before merge.",
+      "observed": {
+        "branch": "main",
+        "protected": false,
+        "repo": "ossydotpy/noti",
+        "required_approving_review_count": null
+      },
+      "remediation": "Require pull request reviews with a minimum of one approving review.",
+      "source": "github:ossydotpy/noti",
+      "status": "fail",
+      "title": "Pull requests require at least one approval"
+    },
+    {
+      "collected_at": "2026-12-18T14:10:29Z",
+      "control_id": "GH-BRANCH-003",
+      "duration_ms": 1,
+      "error": null,
+      "expected": "Force pushes and deletions are disabled on the default branch.",
+      "observed": {
+        "allow_deletions": null,
+        "allow_force_pushes": null,
+        "branch": "main",
+        "protected": false,
+        "repo": "ossydotpy/noti"
+      },
+      "remediation": "Disable force pushes and branch deletion in branch protection settings.",
+      "source": "github:ossydotpy/noti",
+      "status": "fail",
+      "title": "Force pushes and branch deletion are blocked"
+    },
+    {
+      "collected_at": "2026-12-18T14:10:29Z",
+      "control_id": "GH-BRANCH-004",
+      "duration_ms": 1,
+      "error": null,
+      "expected": "Administrators are subject to the default branch protection rules.",
+      "observed": {
+        "branch": "main",
+        "enforce_admins": null,
+        "protected": false,
+        "repo": "ossydotpy/noti"
+      },
+      "remediation": "Enable the enforce administrators option on the default branch protection rule.",
+      "source": "github:ossydotpy/noti",
+      "status": "fail",
+      "title": "Branch protection applies to administrators"
+    },
+    {
+      "collected_at": "2026-12-18T14:10:29Z",
+      "control_id": "GH-SEC-001",
+      "duration_ms": 1,
+      "error": null,
+      "expected": "GitHub secret scanning is enabled for the repository.",
+      "observed": {
+        "repo": "ossydotpy/noti",
+        "secret_scanning": "disabled"
+      },
+      "remediation": "Enable secret scanning in the repository code security settings.",
+      "source": "github:ossydotpy/noti",
+      "status": "fail",
+      "title": "Secret scanning is enabled"
+    },
+    {
+      "collected_at": "2026-12-18T14:10:29Z",
+      "control_id": "GH-SEC-002",
+      "duration_ms": 1,
+      "error": null,
+      "expected": "Dependabot security updates are enabled for the repository.",
+      "observed": {
+        "dependabot_security_updates": "disabled",
+        "repo": "ossydotpy/noti"
+      },
+      "remediation": "Enable Dependabot security updates in the repository code security settings.",
+      "source": "github:ossydotpy/noti",
+      "status": "fail",
+      "title": "Dependabot security updates are enabled"
+    },
+    {
+      "collected_at": "2026-12-18T14:10:29Z",
+      "control_id": "GH-ACTIONS-001",
+      "duration_ms": 1,
+      "error": null,
+      "expected": "The default GITHUB_TOKEN permission is read.",
+      "observed": {
+        "can_approve_pull_request_reviews": false,
+        "default_workflow_permissions": "read",
+        "repo": "ossydotpy/noti"
+      },
+      "remediation": "Set default workflow permissions to read-only in Actions settings.",
+      "source": "github:ossydotpy/noti",
+      "status": "pass",
+      "title": "Default workflow token permissions are read-only"
+    }
+  ],
+  "schema_version": "1.0",
+  "sources": {
+    "github:ossydotpy/noti": {
+      "branch": "main",
+      "collected_at": "2026-12-18T14:10:29Z",
+      "default_branch": "main"
+    }
+  },
+  "summary": {
+    "error": 0,
+    "fail": 6,
+    "pass": 1,
+    "skip": 0,
+    "total": 7
+  },
+  "tool": {
+    "name": "controlprobe",
+    "version": "0.1.0"
+  }
+}
